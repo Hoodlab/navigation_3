@@ -20,10 +20,9 @@ class MainActivity : ComponentActivity() {
         setContent {
             NavigationTutorialTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                   MyNavigation(
+                       modifier = Modifier.padding(innerPadding)
+                   )
                 }
             }
         }
